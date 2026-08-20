@@ -105,7 +105,7 @@ streamlit run app.py
 
 ## 👤 Author Profile & Context
 
-*   **Author name:** Myla Divya SaiSri
+*   **Author name:** Myla Divya Sai Sri
 *   **Sourcing Context:** Verified Kaggle Production Marketplace Framework
 *   **Professional Networks:** 
     *   **GitHub Repository:** [://github.com](https://github.com/myladivyasaisri)
